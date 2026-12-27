@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101722">
+<meta name="description" content="Brave Qrca tarafından hazırlanan Last War Tapınak Fethi rehberi ve RD9 savaş stratejisi.">
+<title>ORCA'NIN TAPINAK STRATEJİSİ | RD9 • Server 771</title>
+<style>
+:root{--bg:#0b111b;--panel:#141e2b;--panel2:#1b2938;--gold:#e8bd66;--gold2:#ffdf9a;--text:#f4f1e9;--muted:#aab6c5;--line:#314052;--red:#d97864;--green:#83c9a2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at top,#1b2b3b 0,#0b111b 55%);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:var(--gold2)}.wrap{width:min(1100px,92%);margin:auto}
+.hero{min-height:570px;display:flex;align-items:center;text-align:center;position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:linear-gradient(180deg,rgba(5,10,17,.28),rgba(5,10,17,.94)),radial-gradient(circle at 50% 35%,#79552c 0,#283343 28%,#0b111b 70%)}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(232,189,102,.22);transform:rotate(45deg);width:420px;height:420px;left:calc(50% - 210px);top:70px}
+.hero:after{width:320px;height:320px;left:calc(50% - 160px);top:120px;border-color:rgba(232,189,102,.13)}
+.hero-inner{position:relative;z-index:1;width:100%;padding:70px 0}
+.kicker{letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-size:.78rem;font-weight:800}
+h1{font-size:clamp(2.4rem,7vw,5.6rem);line-height:1.02;margin:18px 0 12px;letter-spacing:.035em;text-shadow:0 8px 30px #000}
+.subtitle{font-size:clamp(1rem,2.5vw,1.35rem);color:var(--gold2);letter-spacing:.12em;text-transform:uppercase}
+.hero p{max-width:700px;margin:22px auto;color:#d4dbe4}
+.signature{display:inline-block;border:1px solid rgba(232,189,102,.6);padding:9px 18px;margin-top:18px;color:var(--gold2);letter-spacing:.13em;font-weight:800}
+nav{position:sticky;top:0;z-index:5;background:rgba(11,17,27,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.navinner{display:flex;gap:8px;overflow:auto;padding:12px 0;white-space:nowrap}
+nav a{text-decoration:none;color:var(--muted);font-size:.9rem;padding:7px 11px;border-radius:20px}
+nav a:hover{background:var(--panel2);color:var(--gold2)}
+main{padding:38px 0 70px}.intro{font-size:1.08rem;color:#d6deea;max-width:850px}
+section{scroll-margin-top:85px;margin:34px 0}.section-title{font-size:1.8rem;margin:0 0 8px;color:var(--gold2)}.lead{color:var(--muted);margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:linear-gradient(145deg,var(--panel),#101925);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 12px 28px rgba(0,0,0,.18)}
+.card h3{margin:0 0 7px;color:var(--gold2);font-size:1.12rem}.tag{display:inline-block;font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;color:var(--green);border:1px solid #3b725d;border-radius:20px;padding:3px 9px;margin-bottom:10px}
+.card p{margin:7px 0;color:#d4dce6}.card ul{margin:8px 0 0;padding-left:20px;color:#d4dce6}
+.num{color:var(--gold);font-weight:900;margin-right:7px}
+table{width:100%;border-collapse:collapse;background:var(--panel);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--gold2);background:#1b2938}td{color:#d9e0e8}
+.callout{border-left:4px solid var(--gold);background:#1b2633;padding:16px 18px;border-radius:0 12px 12px 0;color:#e8edf4}
+.warning{border-left-color:var(--red)}.steps{counter-reset:step;display:grid;gap:12px}.step{counter-increment:step;display:flex;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:15px}.step:before{content:counter(step);flex:0 0 32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#3a2d1b;color:var(--gold2);font-weight:900}
+.small{font-size:.88rem;color:var(--muted)}.footer{text-align:center;border-top:1px solid var(--line);padding:30px 0 45px;color:var(--muted)}
+.checklist label{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line);color:#dce3eb}.checklist input{accent-color:#d5a94f;margin-top:5px;transform:scale(1.15)}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.hero{min-height:500px}th,td{padding:10px 9px;font-size:.9rem}.hide-mobile{display:none}}
+@media print{nav{display:none}.hero{min-height:360px}.card{break-inside:avoid}body{background:#fff;color:#111}.card,table,.step{box-shadow:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap hero-inner">
+    <div class="kicker">RD9 • RenegaDES &nbsp; | &nbsp; Server 771</div>
+    <h1>ORCA'NIN<br>TAPINAK STRATEJİSİ</h1>
+    <div class="subtitle">Last War • Temple Conquest Field Guide</div>
+    <p>Tapınağı almak bir başlangıçtır. Asıl farkı; doğru yeteneği seçmek, doğru zamanda kullanmak ve ittifakça birlikte hareket etmek yaratır.</p>
+    <div class="signature">HAZIRLAYAN: BRAVE QRCA</div>
+  </div>
+</header>
+<nav><div class="wrap navinner">
+  <a href="#baslangic">Genel Bakış</a><a href="#takvim">Takvim</a><a href="#tapınaklar">7 Tapınak</a><a href="#kurallar">Kurallar</a><a href="#taktik">Savaş Planı</a><a href="#kontrol">Kontrol Listesi</a><a href="#notlar">Notlar</a>
+</div></nav>
+<main class="wrap">
+<section id="baslangic">
+  <h2 class="section-title">Komutanın notu</h2>
+  <p class="intro">Bu rehber, RD9-RenegaDES ittifakının Server 771'de Tapınak Fethi etkinliğini daha planlı ve koordineli oynaması için hazırlandı. Hedef yalnızca tapınak sahibi olmak değil; ittifakın ihtiyacına uygun yetenekleri seçmek ve savaş saatinde dağılmadan hareket etmektir.</p>
+  <div class="callout"><strong>Temel prensip:</strong> Önce oyun içindeki etkinlik ekranını, tapınak açıklamasını ve sunucu saatini kontrol edin. Sezon, güncelleme ve sunucu ayarları bazı ayrıntıları değiştirebilir. Bu sayfadaki sayısal süreler ve özel koşullar savaş öncesinde oyundan teyit edilmelidir.</div>
+</section>
+<section id="takvim">
+  <h2 class="section-title">1. Etkinlik ve açılma takvimi</h2>
+  <p class="lead">Sezon 7 / Altın Diyar'a Dönüş için topluluk rehberlerinde aktarılan örnek açılma sıralaması:</p>
+  <div class="grid">
+    <article class="card"><span class="tag">3. hafta • 15. gün</span><h3>Yıldız Işığı + Kum Solucanı</h3><p>İlk tapınak grubu.</p></article>
+    <article class="card"><span class="tag">4. hafta • 22. gün</span><h3>Fırtına + Pınar</h3><p>İkinci tapınak grubu.</p></article>
+    <article class="card"><span class="tag">5. hafta • 29. gün</span><h3>Yıldırım + Cehennem</h3><p>Üçüncü tapınak grubu.</p></article>
+    <article class="card"><span class="tag">6. hafta • 36. gün</span><h3>Ay Işığı</h3><p>Son tapınak grubu.</p></article>
+  </div>
+  <p class="small">Bazı rehberlerde haftalık fetih penceresi Pazartesi 12.00 sunucu saati ve yaklaşık 1 saat olarak verilir. 771 için oyun içindeki sayaç ve etkinlik açıklaması esas alınmalıdır.</p>
+</section>
+<section id="tapınaklar">
+  <h2 class="section-title">2. Yedi tapınak, yedi farklı araç</h2>
+  <p class="lead">Aşağıdaki açıklamalar yeteneklerin genel işlevlerini özetler. Kesin hasar, süre, menzil ve kullanım şartlarını oyundaki yetenek açıklamasından doğrulayın.</p>
+  <div class="grid">
+    <article class="card"><span class="tag">Hareket / konumlanma</span><h3>01 • Yıldız Işığı — Wormhole</h3><p>İttifak üyelerinin belirlenen alana taşınmasına yardımcı olur. Toplanma, savunma takviyesi ve ortak saldırı hazırlığı için değerlidir.</p><ul><li>Üyeleri aynı savaş alanında toplamak.</li><li>Ralli öncesi konumlanmayı hızlandırmak.</li><li>Kullanım hakkı ve geçiş aralığını oyun ekranından kontrol etmek.</li></ul></article>
+    <article class="card"><span class="tag">Alan baskısı</span><h3>02 • Kum Solucanı — Sandworm Nest</h3><p>Belirlenen bölgede düşman üslerine baskı kuran alan etkili bir yetenek olarak tanımlanır.</p><ul><li>Düşman yerleşimini dağıtma planlarında değerlendirilir.</li><li>Alan etkisi ve kalkan kısıtlarını önceden kontrol edin.</li><li>Hazırlık sırasında yeteneği kullanan oyuncuyu koruyun.</li></ul></article>
+    <article class="card"><span class="tag">Saldırı desteği</span><h3>03 • Fırtına — Targeted Strike</h3><p>Seçilen hedefe yönelik saldırı hareketini destekler. Toplu ve zamanlaması eşleşmiş saldırılarda kullanılabilir.</p><ul><li>Tek bir hedef üzerinde anlaşın.</li><li>Birlik yürüyüşlerini yetenek penceresine göre ayarlayın.</li><li>Etki süresini oyundan teyit edin.</li></ul></article>
+    <article class="card"><span class="tag">Merkez savunması</span><h3>04 • Pınar — Building Maintenance</h3><p>İttifak Merkezi'nin dayanıklılığını onarmaya yönelik savunma yeteneğidir.</p><ul><li>Merkez baskı altındayken değerlendirin.</li><li>Onarımın ne zaman başlayacağını koordine edin.</li><li>Gerçek onarım miktarını yetenek ekranından kontrol edin.</li></ul></article>
+    <article class="card"><span class="tag">Bölgesel saldırı</span><h3>05 • Yıldırım — Thunder Pulse</h3><p>Belirlenen bölgedeki düşman üslerine yıldırım saldırısı uygulayan yetenek olarak tanımlanır.</p><ul><li>Hedef bölgeyi önceden belirleyin.</li><li>Kullanıcı için kalkan ve güvenlik kısıtlarını kontrol edin.</li><li>Hasar ve etki süresini oyundan doğrulayın.</li></ul></article>
+    <article class="card"><span class="tag">Geniş alan baskısı</span><h3>06 • Cehennem — Flame Storm</h3><p>Seçilen bölgede ateş saldırısı ve alan baskısı oluşturur. Bazı rehberlerde üsleri ve ittifak yapılarını etkileyebildiği belirtilir.</p><ul><li>Kullanımdan önce dost birliklerin konumunu kontrol edin.</li><li>Hazırlık süresindeki güvenlik/kalkan koşullarını inceleyin.</li><li>Merkez hasarı ve etki alanını oyun ekranından teyit edin.</li></ul></article>
+    <article class="card"><span class="tag">Yetenek yenileme</span><h3>07 • Ay Işığı — Lunar Inversion</h3><p>Başka bir ittifak yeteneğinin bekleme süresini yenilemeye yarayan destek yeteneğidir. Kendi bekleme süresini yenilemez.</p><ul><li>Hangi yeteneğin yeniden kullanılacağına önceden karar verin.</li><li>Yenileme zamanını savaş planına bağlayın.</li><li>Hedef yeteneğin uygun durumda olduğunu kontrol edin.</li></ul></article>
+  </div>
+</section>
+<section id="kurallar">
+  <h2 class="section-title">3. Fetih kuralları ve kritik sınırlar</h2>
+  <div class="card">
+    <ul>
+      <li>Fetih ilerlemesi ve sahiplik durumu etkinlik ekranından takip edilir.</li>
+      <li>Topluluk rehberlerinde ittifak başına aynı anda en fazla <strong>3 tapınak</strong> sınırı aktarılır.</li>
+      <li>Tapınak seçimi, ittifakın sahip olduğu diğer tapınaklarla birlikte düşünülmelidir.</li>
+      <li>Tapınaktan vazgeçme ve yeni tapınak hedefleme işlemlerinin zaman kısıtları olabilir.</li>
+      <li>Tapınak sahipliği, tek başına ittifak arazisinin sınırını genişletmez.</li>
+      <li>Fetih penceresi, uygunluk şartları ve savaş bölgesi kısıtları sunucu/etkinlik ekranından teyit edilmelidir.</li>
+    </ul>
+  </div>
+  <div class="callout warning" style="margin-top:14px"><strong>Önemli:</strong> “Üç tapınak sınırı”, vazgeçme süresi ve bazı tapınak kombinasyonlarına ilişkin özel kısıtlar sezon/güncelleme ile değişebilir. Kesin karar öncesi oyun içi kurallar ekranını kontrol edin.</div>
+</section>
+<section id="taktik">
+  <h2 class="section-title">4. RD9 için örnek savaş planı</h2>
+  <p class="lead">Bu, yeteneklerin işlevlerine göre hazırlanmış genel bir koordinasyon şablonudur; gerçek savaşta mevcut tapınaklara ve rakibe göre uyarlanmalıdır.</p>
+  <div class="steps">
+    <div class="step"><div><strong>Hedefi ve komutayı belirle.</strong><br><span class="small">Tek hedef, tek çağrı kanalı ve yetenekleri kullanacak sorumlu oyuncular önceden açıklansın.</span></div></div>
+    <div class="step"><div><strong>Toplanma ve konumlanma.</strong><br><span class="small">Wormhole mevcutsa üyeleri uygun alanda toplayın; herkesin hedef ve zamanlamayı bildiğinden emin olun.</span></div></div>
+    <div class="step"><div><strong>Ortak saldırı penceresi.</strong><br><span class="small">Targeted Strike gibi saldırı desteğini, birlik yürüyüşleri ve ralli zamanlarıyla eşleştirin.</span></div></div>
+    <div class="step"><div><strong>Alan baskısını doğru anda kullan.</strong><br><span class="small">Sandworm, Thunder Pulse veya Flame Storm gibi yetenekleri hedef bölge ve güvenlik koşulları kontrol edildikten sonra devreye alın.</span></div></div>
+    <div class="step"><div><strong>Merkezi koru ve yetenekleri sırala.</strong><br><span class="small">Building Maintenance savunma ihtiyacına göre kullanılsın. Lunar Inversion varsa hangi yeteneği yenileyeceği önceden kararlaştırılsın.</span></div></div>
+    <div class="step"><div><strong>Savaş sonrası değerlendirme.</strong><br><span class="small">Kullanılan yetenekleri, zamanlamayı, kayıpları ve bir sonraki fetih için eksikleri not edin.</span></div></div>
+  </div>
+</section>
+<section id="kontrol">
+  <h2 class="section-title">5. Savaş öncesi RD9 kontrol listesi</h2>
+  <div class="card checklist">
+    <label><input type="checkbox"> Etkinlik saati ve geri sayım 771 sunucusunda kontrol edildi.</label>
+    <label><input type="checkbox"> Hedef tapınak ve sahiplik durumu belirlendi.</label>
+    <label><input type="checkbox"> Üç tapınak sınırı ve varsa bırakma kısıtları kontrol edildi.</label>
+    <label><input type="checkbox"> Sorumlu oyuncular ve yetenek kullanma yetkileri belirlendi.</label>
+    <label><input type="checkbox"> Ana hedef ve yedek hedef ittifaka duyuruldu.</label>
+    <label><input type="checkbox"> Ralli liderleri, birlikler ve toplanma alanı belirlendi.</label>
+    <label><input type="checkbox"> Kalkan/koruma kısıtları ve yetenek bekleme süreleri kontrol edildi.</label>
+    <label><input type="checkbox"> Savaş sonrası raporlama ve değerlendirme planlandı.</label>
+  </div>
+  <p class="small">Bu kutucuklar tarayıcıda geçici olarak işaretlenir; sayfa yenilendiğinde sıfırlanabilir.</p>
+</section>
+<section id="notlar">
+  <h2 class="section-title">6. 771 sunucusu için doğrulanacak bilgiler</h2>
+  <div class="grid">
+    <article class="card"><h3>Sunucu / sezon</h3><p>Aktif sezon: <strong>Oyun içinden eklenecek</strong></p><p>Fetih günü ve saati: <strong>Oyun içinden eklenecek</strong></p></article>
+    <article class="card"><h3>RD9 mevcut durum</h3><p>Sahip olunan tapınaklar: <strong>Güncellenecek</strong></p><p>Hedeflenen tapınaklar: <strong>Güncellenecek</strong></p></article>
+  </div>
+  <p class="small">Bu rehber, sezon 7 tapınak sistemi için genel bir strateji dokümanıdır. Oyun içi ekran görüntüleri geldikçe 771'e özel bilgilerle güncellenecektir.</p>
+</section>
+</main>
+<footer class="footer"><div class="wrap"><strong style="color:var(--gold2)">RD9 • RenegaDES</strong><br>Server 771 · ORCA'NIN TAPINAK STRATEJİSİ<br><span class="small">Hazırlayan: Brave Qrca · Bir ittifaktan fazlası, bir aileyiz.</span></div></footer>
+</body>
+</html>
